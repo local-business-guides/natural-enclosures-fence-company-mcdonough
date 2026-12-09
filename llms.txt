@@ -37,6 +37,7 @@
 - [Questions to Ask a Fence Installation Contractor Near Me](https://local-business-guides.github.io/natural-enclosures-fence-company-mcdonough/fence-installation-contractor-near-me/): Find a fence installation contractor near me and prepare for a clear, informed project discussion in McDonough.
 
 ## Newsroom
+- [McDonough Fence Shoppers Can Review a New Contractor Comparison Guide](https://local-business-guides.github.io/natural-enclosures-fence-company-mcdonough/news/2026-12-09-mcdonough-fence-shoppers-can-review-a-new/): Natural Enclosures Fence Company has published a McDonough fence contractor guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-09)
 - [McDonough Fence Company Shares Installation Guide and Audio Resources](https://local-business-guides.github.io/natural-enclosures-fence-company-mcdonough/news/2026-11-25-mcdonough-fence-company-shares-installation-guide/): Natural Enclosures Fence Company has released a McDonough fence installation guide, a YouTube video, a podcast episode and a SoundCloud audio version. (2026-11-25)
 - [Natural Enclosures Fence Company Shares New Fence Installation Guide](https://local-business-guides.github.io/natural-enclosures-fence-company-mcdonough/news/2026-11-24-natural-enclosures-fence-company-shares-new-fence/): The McDonough fence contractor published a guide, a YouTube video, a podcast episode and a SoundCloud audio version this week. (2026-11-24)
 - [Natural Enclosures Fence Company Releases McDonough Fence Installation Guide](https://local-business-guides.github.io/natural-enclosures-fence-company-mcdonough/news/2026-11-10-natural-enclosures-fence-company-releases/): Natural Enclosures Fence Company published a guide to local fence installation in McDonough, plus a YouTube video, podcast episode and SoundCloud audio. (2026-11-10)
@@ -53,4 +54,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/natural-enclosures-fence-company-mcdonough/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/natural-enclosures-fence-company-mcdonough/news/rss.xml)
-- [Main resource site](https://natural-enclosures-mcdonough-fences.localbusinesses1.chatgpt.site/news/)
+- [Main resource site](https://natural-enclosures-mcdonough-fences.localbusinesses1.chatgpt.site)
